@@ -1,5 +1,127 @@
 [
   {
+    "slug": "card-game",
+    "title": "CardGame",
+    "year": "2026",
+    "cardSummary": "Multiplayer web platform for social card games with 2–8 players across phones and desktops.",
+    "summary": "A real-time multiplayer web platform for social card games (2 to 8 players around a virtual table) featuring a custom game engine, link-based invites, spectator mode, and English/PT-BR localization.",
+    "description": [
+      "CardGame is a web platform built for 2 to 8 players gathered around a shared virtual table on phones or computers. One player signs in with an email code to host a table, and everyone else joins immediately from a shared link with just a nickname — with automatic English and Brazilian Portuguese localization.",
+      "Under the hood, it is structured as a TypeScript monorepo separating the reusable card-game engine (cards, zones, visibility, and per-player views), shared protocol schemas, a WebSocket + PostgreSQL server managing rooms, seats, spectators, and reconnects, and a responsive React web client.",
+      "The platform includes a playable Hitster music-timeline game built on top of the engine, backed by custom data pipelines that scrape and enrich US and Brazilian song catalogs via MusicBrainz."
+    ],
+    "highlights": [
+      "Custom card-game engine supporting zones, card visibility, and per-player state views",
+      "Real-time WebSocket multiplayer for 2–8 players with shareable room links, spectators, and reconnects",
+      "Responsive round-table UI tailored for desktop and mobile portrait/landscape play",
+      "Built-in English and Brazilian Portuguese (PT-BR) localization with saved preference",
+      "Playable Hitster music-timeline game with automated Billboard and Brazilian MusicBrainz song pipelines"
+    ],
+    "tech": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "WebSockets",
+      "PostgreSQL",
+      "Zod",
+      "Vite"
+    ],
+    "thumbnail": "images/cardgame.png",
+    "media": "images/cardgame.png",
+    "github": "https://github.com/matheusdelimasilva/CardGame"
+  },
+  {
+    "slug": "lucid-telemetry-demo",
+    "title": "Vehicle Telemetry Stream",
+    "year": "2026",
+    "cardSummary": "Rust & Kafka (Redpanda) vehicle telemetry streaming environment for porting Scala Spark jobs with parity checks.",
+    "summary": "An illustrative streaming modernization environment for porting Scala Spark Structured Streaming vehicle telemetry jobs (battery health & charging sessions) to Rust stream processors on Kafka/Redpanda with Protobuf schemas, deterministic replay, and privacy checks.",
+    "description": [
+      "Vehicle Telemetry Stream is an illustrative engineering environment built around modernizing vehicle-to-cloud telemetry pipelines — specifically migrating legacy Scala/Spark Structured Streaming jobs for battery health and charging sessions onto purpose-built Rust stream processors.",
+      "Events flow over Kafka (Redpanda) using Protobuf wire schemas (`prost` in Rust, ScalaPB in Spark, and Python generators), with pinned Docker and CI toolchains so every component runs reproducibly.",
+      "To verify migrations safely without disrupting downstream consumers, the environment centers on explicit behavior contracts, a deterministic replay harness against a frozen Scala baseline, shadow-topic parity verification, and privacy regression checks on synthetic data."
+    ],
+    "highlights": [
+      "Re-platforms Scala Spark Structured Streaming telemetry jobs to Rust stream processors (`rdkafka`, `prost`, `tokio`)",
+      "Kafka-compatible Redpanda broker orchestrated via Docker Compose and Makefile workflows",
+      "Shared Protobuf schemas across Rust, Scala/Spark, and Python event generators",
+      "Deterministic replay harness with behavior contracts, parity checks, and privacy regression checks",
+      "Fully synthetic dataset and pinned CI pipeline across Rust, Python, and JDK/Spark"
+    ],
+    "tech": [
+      "Rust",
+      "Kafka",
+      "Redpanda",
+      "Protobuf",
+      "Scala",
+      "Apache Spark",
+      "Docker",
+      "Python"
+    ],
+    "thumbnail": "images/lucid-telemetry.jpg",
+    "media": "images/lucid-telemetry.jpg",
+    "github": "https://github.com/matheusdelimasilva/lucid-telemetry-demo"
+  },
+  {
+    "slug": "fintech-ops-console",
+    "title": "Fintech Ops Console",
+    "year": "2026",
+    "cardSummary": "Internal fintech operations console with RBAC, refund approvals, feature flags, and audit trails.",
+    "summary": "A full-stack prototype demonstrating a reusable backend-enforced foundation — RBAC, approval limits, controlled state transitions, and transactional audit logging — shared across Refund Operations and Feature Flags.",
+    "description": [
+      "Fintech Ops Console is a full-stack internal operations prototype showing how a single set of server-enforced controls — role-based authorization, required action reasons, strict state transitions, and an append-only audit trail — can be built once and reused across multiple workflows.",
+      "It powers two operational domains: Refund Operations, where Support, Ops Managers, and Admins approve, reject, or escalate requests under server-enforced dollar limits ($500 / $5,000 / unlimited); and Feature Flags, managing staging and production rollout percentages with explicit server-verified confirmation for production changes.",
+      "Every mutation is written in the same SQLite transaction as its audit record (capturing actor, role, timestamp, reason, and before/after values). The FastAPI backend and React + TypeScript frontend are backed by automated pytest, ruff, oxlint, and vitest checks."
+    ],
+    "highlights": [
+      "Server-enforced RBAC across Support, Operations Manager, and Admin roles with per-role refund approval limits",
+      "Transactional append-only audit trail recording actor, role, timestamp, reason, and before/after values",
+      "Reusable controls powering both Refund Operations queues and staging/production Feature Flags",
+      "Filterable audit history linked directly from every individual refund request and feature flag",
+      "Full-stack FastAPI + React/TypeScript architecture with automated backend and frontend test suites"
+    ],
+    "tech": [
+      "Python",
+      "FastAPI",
+      "React",
+      "TypeScript",
+      "SQLite",
+      "Vite",
+      "RBAC"
+    ],
+    "thumbnail": "images/fintech-ops.jpg",
+    "media": "images/fintech-ops.jpg",
+    "github": "https://github.com/matheusdelimasilva/Fintech-Ops-Prototype"
+  },
+  {
+    "slug": "wordi-ptbr",
+    "title": "Wordi — PT-BR Wordle",
+    "year": "2026",
+    "cardSummary": "Brazilian Portuguese Wordle clone in zero-dependency TypeScript with accent-aware feedback.",
+    "summary": "A single-page Brazilian Portuguese word-guessing game with a curated accented word list and a four-color feedback system that distinguishes right letters with the wrong accent.",
+    "description": [
+      "Wordi is a Brazilian Portuguese clone of Wordle built as a fast, single-page web app with zero runtime framework dependencies — just strict TypeScript, HTML, and CSS.",
+      "Because accents carry real meaning in Portuguese (á, é, ã, ç, etc.), Wordi extends the classic three-color rules with a fourth purple tile state for letters that match the base character but have a different accent.",
+      "The game includes animated pop/flip/shake/bounce tiles, both physical and on-screen keyboard input, a first-visit tutorial modal, and one-click emoji score sharing via WhatsApp or clipboard."
+    ],
+    "highlights": [
+      "Accent-aware 4-color tile feedback (green, yellow, purple for wrong accent, gray)",
+      "Curated 5-letter Brazilian Portuguese word list supporting accented forms",
+      "Zero runtime dependencies — built purely with strict TypeScript, HTML, and CSS",
+      "Animated tiles, on-screen and physical keyboard support, and a first-visit tutorial",
+      "Shareable emoji score grid via WhatsApp or clipboard"
+    ],
+    "tech": [
+      "TypeScript",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "thumbnail": "images/wordi.jpg",
+    "media": "images/wordi.jpg",
+    "github": "https://github.com/matheusdelimasilva/wordle-ptbr"
+  },
+  {
     "slug": "job-pilot",
     "title": "JobPilot - AI Agent",
     "year": "2026",
@@ -112,6 +234,31 @@
     "thumbnail": "images/portfolio-2.jpg",
     "media": "images/portfolio-2.jpg",
     "github": "https://github.com/Polidori-112/JuniorDesign"
+  },
+  {
+    "slug": "network-incident-detector",
+    "title": "Network Incident Detector",
+    "year": "2023",
+    "cardSummary": "Python & Scapy packet analyzer that detects network scans and cleartext credentials.",
+    "summary": "A command-line intrusion detection tool built with Scapy that inspects live network interfaces or PCAP files to flag reconnaissance scans and exposed credentials.",
+    "description": [
+      "Network Incident Detector is a Python CLI tool that analyzes either a live stream of network packets on a chosen interface or a recorded PCAP capture, raising real-time alerts whenever suspicious traffic is detected.",
+      "It inspects packet flags and application payloads to detect stealth and vulnerability scans — including NULL, FIN, Xmas, Nikto, and SMB scans — as well as usernames and passwords sent in the clear over HTTP Basic Authentication, FTP, and IMAP."
+    ],
+    "highlights": [
+      "Supports both live network interface sniffing (-i) and offline PCAP file analysis (-r)",
+      "Detects NULL, FIN, Xmas, Nikto, and SMB reconnaissance scans",
+      "Flags cleartext credentials transmitted over HTTP Basic Auth, FTP, and IMAP"
+    ],
+    "tech": [
+      "Python",
+      "Scapy",
+      "Network Security",
+      "Packet Analysis"
+    ],
+    "thumbnail": "images/network-detector.jpg",
+    "media": "images/network-detector.jpg",
+    "github": "https://github.com/matheusdelimasilva/Network-Incident-Detector"
   },
   {
     "slug": "energy-usage-predictor",
