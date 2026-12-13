@@ -3,8 +3,8 @@
     "slug": "card-game",
     "title": "CardGame",
     "year": "2026",
-    "cardSummary": "Multiplayer web platform for social card games with 2–8 players across phones and desktops.",
-    "summary": "A real-time multiplayer web platform for social card games (2 to 8 players around a virtual table) featuring a custom game engine, link-based invites, spectator mode, and English/PT-BR localization.",
+    "cardSummary": "Invite up to seven friends to a virtual card table with a single link.",
+    "summary": "I built a multiplayer card engine that keeps each player’s hand private, handles reconnects, and lets friends watch from the sidelines. The interface works in English and Brazilian Portuguese.",
     "description": [
       "CardGame is a web platform built for 2 to 8 players gathered around a shared virtual table on phones or computers. One player signs in with an email code to host a table, and everyone else joins immediately from a shared link with just a nickname — with automatic English and Brazilian Portuguese localization.",
       "Under the hood, it is structured as a TypeScript monorepo separating the reusable card-game engine (cards, zones, visibility, and per-player views), shared protocol schemas, a WebSocket + PostgreSQL server managing rooms, seats, spectators, and reconnects, and a responsive React web client.",
@@ -28,14 +28,87 @@
     ],
     "thumbnail": "images/cardgame.png",
     "media": "images/cardgame.png",
-    "github": "https://github.com/matheusdelimasilva/CardGame"
+    "github": "https://github.com/matheusdelimasilva/CardGame",
+    "art": "cards",
+    "mediaCaption": "Game screenshot · A multiplayer table",
+    "buildNotes": [
+      "The host signs in once. Friends join with a link and a nickname.",
+      "The server sends each player a different view of the table, so a reconnect restores the right hand."
+    ]
+  },
+  {
+    "slug": "wordi-ptbr",
+    "title": "Wordi — PT-BR Wordle",
+    "year": "2026",
+    "cardSummary": "A daily word puzzle in Brazilian Portuguese with a hint for misplaced accents.",
+    "summary": "What if you guessed the right letter but missed the accent? I added a fourth tile color to give that clue without giving the word away.",
+    "description": [
+      "Wordi is a Brazilian Portuguese clone of Wordle built as a fast, single-page web app with zero runtime framework dependencies — just strict TypeScript, HTML, and CSS.",
+      "Because accents carry real meaning in Portuguese (á, é, ã, ç, etc.), Wordi extends the classic three-color rules with a fourth purple tile state for letters that match the base character but have a different accent.",
+      "The game includes animated pop/flip/shake/bounce tiles, both physical and on-screen keyboard input, a first-visit tutorial modal, and one-click emoji score sharing via WhatsApp or clipboard."
+    ],
+    "highlights": [
+      "Accent-aware 4-color tile feedback (green, yellow, purple for wrong accent, gray)",
+      "Curated 5-letter Brazilian Portuguese word list supporting accented forms",
+      "Zero runtime dependencies — built purely with strict TypeScript, HTML, and CSS",
+      "Animated tiles, on-screen and physical keyboard support, and a first-visit tutorial",
+      "Shareable emoji score grid via WhatsApp or clipboard"
+    ],
+    "tech": [
+      "TypeScript",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "thumbnail": "images/wordi.jpg",
+    "media": "images/wordi.jpg",
+    "github": "https://github.com/matheusdelimasilva/wordle-ptbr",
+    "art": "wordi",
+    "displayTitle": "Wordi",
+    "mediaCaption": "Sample round · Wordi in Brazilian Portuguese",
+    "buildNotes": [
+      "In SAÚDE, a purple U means the position is right and the accent is missing.",
+      "I kept both spellings in the dictionary so players can type on an unaccented keyboard."
+    ]
+  },
+  {
+    "slug": "swarmbot",
+    "title": "Swarmbot",
+    "year": "2023",
+    "cardSummary": "A team of tiny robots that coordinate over Wi-Fi and flashing lights.",
+    "summary": "For our junior design project at Tufts, we gave Arduino robots two ways to communicate. They shared information over Wi-Fi and used light signals to sense each other.",
+    "description": [
+      "Built for Tufts Junior Design, Swarmbot explored how autonomous Arduino robots can exchange state and coordinate tasks using Wi-Fi and optical light signaling.",
+      "The firmware integrated wireless networking, light-based communication, ambient color sensing, and battery monitoring — bridging embedded C++ software with custom robotics hardware."
+    ],
+    "highlights": [
+      "Tufts Junior Design team robotics project built on Arduino",
+      "Coordinated robot behavior over Wi-Fi and optical light signaling",
+      "Integrated color/ambient light sensing, state machines, and battery monitoring"
+    ],
+    "tech": [
+      "Arduino",
+      "C++",
+      "Wi-Fi",
+      "Embedded Systems",
+      "Robotics"
+    ],
+    "thumbnail": "images/portfolio-2.jpg",
+    "media": "images/portfolio-2.jpg",
+    "github": "https://github.com/Polidori-112/JuniorDesign",
+    "art": "swarm",
+    "mediaCaption": "Prototype photo · Swarmbot",
+    "buildNotes": [
+      "Each robot reads color and ambient light and keeps track of its own battery.",
+      "A state machine decides how to respond as the sensors and messages change."
+    ]
   },
   {
     "slug": "lucid-telemetry-demo",
     "title": "Vehicle Telemetry Stream",
     "year": "2026",
-    "cardSummary": "Rust & Kafka (Redpanda) vehicle telemetry streaming environment for porting Scala Spark jobs with parity checks.",
-    "summary": "An illustrative streaming modernization environment for porting Scala Spark Structured Streaming vehicle telemetry jobs (battery health & charging sessions) to Rust stream processors on Kafka/Redpanda with Protobuf schemas, deterministic replay, and privacy checks.",
+    "cardSummary": "A test bench for comparing Spark and Rust on the same car data.",
+    "summary": "I replayed synthetic battery readings and charging sessions through both systems to check that the new Rust programs produced the same results as the Spark jobs.",
     "description": [
       "Vehicle Telemetry Stream is an illustrative engineering environment built around modernizing vehicle-to-cloud telemetry pipelines — specifically migrating legacy Scala/Spark Structured Streaming jobs for battery health and charging sessions onto purpose-built Rust stream processors.",
       "Events flow over Kafka (Redpanda) using Protobuf wire schemas (`prost` in Rust, ScalaPB in Spark, and Python generators), with pinned Docker and CI toolchains so every component runs reproducibly.",
@@ -60,14 +133,52 @@
     ],
     "thumbnail": "images/lucid-telemetry.jpg",
     "media": "images/lucid-telemetry.jpg",
-    "github": "https://github.com/matheusdelimasilva/lucid-telemetry-demo"
+    "github": "https://github.com/matheusdelimasilva/lucid-telemetry-demo",
+    "art": "telemetry",
+    "mediaCaption": "Project artwork · Vehicle telemetry",
+    "buildNotes": [
+      "The test data covers battery health and charging sessions, including late or duplicated readings.",
+      "I kept the original Spark output as a reference so a change in the Rust version would be easy to spot."
+    ]
+  },
+  {
+    "slug": "fpga-wave-analyzer",
+    "title": "FPGA Logic & Wave Analyzer",
+    "year": "2024",
+    "cardSummary": "Watch digital signals from an FPGA change in real time.",
+    "summary": "My senior design team at Tufts built a desktop app that reads logic signals over a serial connection and plots the waveforms for inspection.",
+    "description": [
+      "Built as part of my Tufts Senior Design project, this desktop logic analyzer streamlines embedded hardware debugging by streaming signal data from an FPGA over UART into an interactive waveform viewer.",
+      "Written in Python with PyQt6 and packaged as a standalone desktop app, it replaces raw serial output with a cleaner, faster workflow for validating digital hardware behavior during development."
+    ],
+    "highlights": [
+      "Tufts Senior Design capstone project for FPGA logic analysis",
+      "Captures and visualizes FPGA signals in real time over UART",
+      "Built with Python and PyQt6 and packaged as a desktop executable"
+    ],
+    "tech": [
+      "Python",
+      "PyQt6",
+      "Pandas",
+      "UART",
+      "FPGA"
+    ],
+    "thumbnail": "images/portfolio-8.jpg",
+    "media": "images/portfolio-8.jpg",
+    "github": "https://github.com/ksui01/MacCheeseGUI",
+    "art": "logic",
+    "mediaCaption": "Interface preview · FPGA signal viewer",
+    "buildNotes": [
+      "The serial connection carries samples from the board into the Python app.",
+      "We packaged the viewer as a desktop executable so classmates could use it without setting up Python."
+    ]
   },
   {
     "slug": "fintech-ops-console",
     "title": "Fintech Ops Console",
     "year": "2026",
-    "cardSummary": "Internal fintech operations console with RBAC, refund approvals, feature flags, and audit trails.",
-    "summary": "A full-stack prototype demonstrating a reusable backend-enforced foundation — RBAC, approval limits, controlled state transitions, and transactional audit logging — shared across Refund Operations and Feature Flags.",
+    "cardSummary": "A prototype for reviewing refunds and rolling out new features.",
+    "summary": "I used two different workflows to try out a shared permissions system. The backend checks approval limits and records each change in an audit log.",
     "description": [
       "Fintech Ops Console is a full-stack internal operations prototype showing how a single set of server-enforced controls — role-based authorization, required action reasons, strict state transitions, and an append-only audit trail — can be built once and reused across multiple workflows.",
       "It powers two operational domains: Refund Operations, where Support, Ops Managers, and Admins approve, reject, or escalate requests under server-enforced dollar limits ($500 / $5,000 / unlimited); and Feature Flags, managing staging and production rollout percentages with explicit server-verified confirmation for production changes.",
@@ -91,42 +202,20 @@
     ],
     "thumbnail": "images/fintech-ops.jpg",
     "media": "images/fintech-ops.jpg",
-    "github": "https://github.com/matheusdelimasilva/Fintech-Ops-Prototype"
-  },
-  {
-    "slug": "wordi-ptbr",
-    "title": "Wordi — PT-BR Wordle",
-    "year": "2026",
-    "cardSummary": "Brazilian Portuguese Wordle clone in zero-dependency TypeScript with accent-aware feedback.",
-    "summary": "A single-page Brazilian Portuguese word-guessing game with a curated accented word list and a four-color feedback system that distinguishes right letters with the wrong accent.",
-    "description": [
-      "Wordi is a Brazilian Portuguese clone of Wordle built as a fast, single-page web app with zero runtime framework dependencies — just strict TypeScript, HTML, and CSS.",
-      "Because accents carry real meaning in Portuguese (á, é, ã, ç, etc.), Wordi extends the classic three-color rules with a fourth purple tile state for letters that match the base character but have a different accent.",
-      "The game includes animated pop/flip/shake/bounce tiles, both physical and on-screen keyboard input, a first-visit tutorial modal, and one-click emoji score sharing via WhatsApp or clipboard."
-    ],
-    "highlights": [
-      "Accent-aware 4-color tile feedback (green, yellow, purple for wrong accent, gray)",
-      "Curated 5-letter Brazilian Portuguese word list supporting accented forms",
-      "Zero runtime dependencies — built purely with strict TypeScript, HTML, and CSS",
-      "Animated tiles, on-screen and physical keyboard support, and a first-visit tutorial",
-      "Shareable emoji score grid via WhatsApp or clipboard"
-    ],
-    "tech": [
-      "TypeScript",
-      "JavaScript",
-      "HTML",
-      "CSS"
-    ],
-    "thumbnail": "images/wordi.jpg",
-    "media": "images/wordi.jpg",
-    "github": "https://github.com/matheusdelimasilva/wordle-ptbr"
+    "github": "https://github.com/matheusdelimasilva/Fintech-Ops-Prototype",
+    "art": "console",
+    "mediaCaption": "Interface concept · Refunds and feature flags",
+    "buildNotes": [
+      "The server checks the user’s role and refund limit before allowing an approval.",
+      "Each decision and its audit record are saved together, including what changed and why."
+    ]
   },
   {
     "slug": "job-pilot",
     "title": "JobPilot - AI Agent",
     "year": "2026",
-    "cardSummary": "AI agent that tailors your resume and applies for jobs autonomously.",
-    "summary": "An AI-powered job application agent that enriches postings, tailors resumes, generates cover letters, and drives browser-based auto-apply — with intentional human-in-the-loop review before anything gets submitted.",
+    "cardSummary": "An assistant that drafts applications and waits for your review.",
+    "summary": "JobPilot reads a job posting, adapts a résumé, and drafts a cover letter. The applicant reviews the result before submission.",
     "description": [
       "JobPilot is a CLI-driven agent that takes a job URL and handles the full application pipeline: scraping the posting, enriching it with extracted details, and tailoring a resume specifically for that role. Before anything gets submitted, it pauses for human review so you can inspect and edit the resume — keeping sensitive materials fully under your control.",
       "After confirmation, the agent regenerates the PDF, writes a cover letter, and launches the apply pipeline using browser automation. An optional --assist mode lets the agent pause mid-apply when it hits human-only blockers like email verification or MFA, wait for you to resolve them, and then resume — making it resilient against the friction that breaks fully autonomous tools.",
@@ -152,14 +241,21 @@
     ],
     "thumbnail": "images/jobpilot.png",
     "media": "images/jobpilot.png",
-    "github": "https://github.com/matheusdelimasilva/JobPilot"
+    "github": "https://github.com/matheusdelimasilva/JobPilot",
+    "art": "pilot",
+    "displayTitle": "JobPilot",
+    "mediaCaption": "Project artwork · JobPilot",
+    "buildNotes": [
+      "The applicant starts with a specific job URL and can review the tailored résumé before submission.",
+      "SQLite keeps the application status and generated files connected across sessions."
+    ]
   },
   {
     "slug": "knight-platformer",
     "title": "Knight Platformer",
     "year": "2022",
-    "cardSummary": "A 2D browser-playable platformer built in Godot as a hands-on game dev project.",
-    "summary": "A 2D platformer built in Godot to explore game development fundamentals — physics, movement, and level design — playable directly in the browser.",
+    "cardSummary": "A small browser adventure I made to learn game physics in Godot.",
+    "summary": "I used this platformer to experiment with movement, jumps, and level design. It runs in the browser.",
     "description": [
       "Knight Platformer was a self-directed project to get hands-on experience with game development. Building it in Godot meant learning its scene system, physics engine, and GDScript while designing something fun to play.",
       "The game runs directly in the browser with character movement using arrow keys or WASD and jumping bound to Space. Exporting it for the web made it easy to share and play with no installation required."
@@ -177,40 +273,20 @@
     "thumbnail": "images/game_demo.gif",
     "media": "images/game_demo.gif",
     "github": "https://github.com/matheusdelimasilva/knight-game",
-    "demo": "https://www.matheuslsilva.com/knight-game/Platformer.html"
-  },
-  {
-    "slug": "fpga-wave-analyzer",
-    "title": "FPGA Logic & Wave Analyzer",
-    "year": "2024",
-    "cardSummary": "Desktop GUI for real-time capture and visualization of FPGA signals via UART.",
-    "summary": "Tufts Senior Design desktop application built in Python and PyQt6 for inspecting and visualizing FPGA logic signals over UART.",
-    "description": [
-      "Built as part of my Tufts Senior Design project, this desktop logic analyzer streamlines embedded hardware debugging by streaming signal data from an FPGA over UART into an interactive waveform viewer.",
-      "Written in Python with PyQt6 and packaged as a standalone desktop app, it replaces raw serial output with a cleaner, faster workflow for validating digital hardware behavior during development."
-    ],
-    "highlights": [
-      "Tufts Senior Design capstone project for FPGA logic analysis",
-      "Captures and visualizes FPGA signals in real time over UART",
-      "Built with Python and PyQt6 and packaged as a desktop executable"
-    ],
-    "tech": [
-      "Python",
-      "PyQt6",
-      "Pandas",
-      "UART",
-      "FPGA"
-    ],
-    "thumbnail": "images/portfolio-8.jpg",
-    "media": "images/portfolio-8.jpg",
-    "github": "https://github.com/ksui01/MacCheeseGUI"
+    "demo": "https://www.matheuslsilva.com/knight-game/Platformer.html",
+    "art": "platform",
+    "mediaCaption": "Gameplay · Knight Platformer",
+    "buildNotes": [
+      "I built the levels and tuned the character’s movement in Godot.",
+      "Use the arrow keys or WASD to move and the space bar to jump."
+    ]
   },
   {
     "slug": "financial-budget-simulator",
     "title": "Financial Budget Simulator",
     "year": "2023",
-    "cardSummary": "Desktop GUI for interactive scenario modeling and financial forecasting.",
-    "summary": "A Python desktop application for interactive budgeting, scenario modeling, and financial forecasting built for non-technical users.",
+    "cardSummary": "Compare budget scenarios and see how today’s choices add up.",
+    "summary": "I built a desktop app that lets people change their assumptions and compare forecasts without writing code.",
     "description": [
       "Built to turn spreadsheet-heavy financial planning into an interactive workflow, this desktop tool lets users adjust assumptions and immediately see how changes affect projected budgets and outcomes.",
       "Designed with an approachable GUI so commercial and operations stakeholders can explore scenarios and compare forecasts without touching code or complex formulas."
@@ -227,40 +303,20 @@
       "GUI"
     ],
     "thumbnail": "images/portfolio-1.jpg",
-    "media": "images/portfolio-1.jpg"
-  },
-  {
-    "slug": "swarmbot",
-    "title": "Swarmbot",
-    "year": "2023",
-    "cardSummary": "Arduino robot team coordinating via Wi-Fi and optical signaling.",
-    "summary": "Tufts Junior Design robotics project exploring wireless coordination, sensing, and embedded control across small Arduino-based robots.",
-    "description": [
-      "Built for Tufts Junior Design, Swarmbot explored how autonomous Arduino robots can exchange state and coordinate tasks using Wi-Fi and optical light signaling.",
-      "The firmware integrated wireless networking, light-based communication, ambient color sensing, and battery monitoring — bridging embedded C++ software with custom robotics hardware."
-    ],
-    "highlights": [
-      "Tufts Junior Design team robotics project built on Arduino",
-      "Coordinated robot behavior over Wi-Fi and optical light signaling",
-      "Integrated color/ambient light sensing, state machines, and battery monitoring"
-    ],
-    "tech": [
-      "Arduino",
-      "C++",
-      "Wi-Fi",
-      "Embedded Systems",
-      "Robotics"
-    ],
-    "thumbnail": "images/portfolio-2.jpg",
-    "media": "images/portfolio-2.jpg",
-    "github": "https://github.com/Polidori-112/JuniorDesign"
+    "media": "images/portfolio-1.jpg",
+    "art": "budget",
+    "mediaCaption": "Desktop screenshot · Budget simulator",
+    "buildNotes": [
+      "The interface lets someone change assumptions without editing formulas or Python code.",
+      "The forecast updates as the inputs change, making it easier to compare scenarios."
+    ]
   },
   {
     "slug": "network-incident-detector",
     "title": "Network Incident Detector",
     "year": "2023",
-    "cardSummary": "Python & Scapy packet analyzer that detects network scans and cleartext credentials.",
-    "summary": "A command-line intrusion detection tool built with Scapy that inspects live network interfaces or PCAP files to flag reconnaissance scans and exposed credentials.",
+    "cardSummary": "A command-line tool that flags suspicious patterns in network traffic.",
+    "summary": "The tool examines live traffic or saved packet captures to help administrators spot potential incidents and exposed credentials.",
     "description": [
       "Network Incident Detector is a Python CLI tool that analyzes either a live stream of network packets on a chosen interface or a recorded PCAP capture, raising real-time alerts whenever suspicious traffic is detected.",
       "It inspects packet flags and application payloads to detect stealth and vulnerability scans — including NULL, FIN, Xmas, Nikto, and SMB scans — as well as usernames and passwords sent in the clear over HTTP Basic Authentication, FTP, and IMAP."
@@ -278,14 +334,20 @@
     ],
     "thumbnail": "images/network-detector.jpg",
     "media": "images/network-detector.jpg",
-    "github": "https://github.com/matheusdelimasilva/Network-Incident-Detector"
+    "github": "https://github.com/matheusdelimasilva/Network-Incident-Detector",
+    "art": "network",
+    "mediaCaption": "Project artwork · Network monitoring",
+    "buildNotes": [
+      "The same analysis works with saved captures and live traffic.",
+      "The tool highlights signs of exposed information so administrators can investigate."
+    ]
   },
   {
     "slug": "energy-usage-predictor",
     "title": "Energy Usage Predictor",
     "year": "2021",
-    "cardSummary": "Decision tree classifier predicting US household electricity usage across 5,000+ homes.",
-    "summary": "A Python machine learning tool that lets users choose household features, trains decision tree classifiers of varying depths on 5,000+ US households, and reports accuracy and feature importance.",
+    "cardSummary": "Which household features best predict electricity use?",
+    "summary": "I trained decision trees on data from over 5,000 US households. The tool compares model accuracy and shows which features influenced the predictions.",
     "description": [
       "Built in Python on a dataset of over 5,000 US households, this tool predicts household electricity consumption (kWh) using decision tree classifiers.",
       "Users interactively filter which household variables to include, train three decision tree models at different tree depths, and inspect both classification accuracy and feature importance to understand what drives energy usage."
@@ -303,14 +365,20 @@
     ],
     "thumbnail": "images/portfolio-3.jpg",
     "media": "images/portfolio-3.jpg",
-    "github": "https://github.com/matheusdelimasilva/energyUsePredictorML"
+    "github": "https://github.com/matheusdelimasilva/energyUsePredictorML",
+    "art": "energy",
+    "mediaCaption": "Portfolio photograph · Energy use",
+    "buildNotes": [
+      "I trained the models on data from more than 5,000 US homes.",
+      "Changing the inputs and tree depth shows how each choice affects accuracy."
+    ]
   },
   {
     "slug": "minigame-board",
     "title": "Minigame Board",
     "year": "2022",
-    "cardSummary": "Chrome's Dinosaur Game implemented in VHDL on an FPGA with VGA output.",
-    "summary": "A hardware implementation of Chrome's Dinosaur Game written in VHDL on an FPGA, rendering 640×480 graphics at 60 Hz over VGA with physical button controls.",
+    "cardSummary": "A jumping game that runs directly on an FPGA.",
+    "summary": "I used VHDL to handle game logic, physical button input, and a 640 × 480 VGA display running at 60 Hz.",
     "description": [
       "This digital design project recreated Chrome's Dinosaur Game directly in FPGA hardware using VHDL. Instead of running on a CPU, game physics, collision detection, and graphics generation are implemented as digital logic.",
       "The FPGA drives a 640×480 @ 60 Hz monitor through a custom resistor-ladder VGA adapter using HSYNC/VSYNC timing counters, paired with physical pushbuttons for jumping and resetting the game."
@@ -329,39 +397,20 @@
     ],
     "thumbnail": "images/portfolio-4.jpg",
     "media": "images/portfolio-4.jpg",
-    "github": "https://github.com/matheusdelimasilva/DinoRunGameVHDL"
-  },
-  {
-    "slug": "pdf-edit",
-    "title": "PDF Edit",
-    "year": "2025",
-    "cardSummary": "Python tool for editing text inside PDFs while preserving document layout and fonts.",
-    "summary": "A Python-based PDF text editor that modifies text in place while preserving original document structure and matching embedded fonts.",
-    "description": [
-      "PDF Edit is a Python tool built to make targeted text edits in PDF documents without breaking their layout or visual formatting.",
-      "When editing a text region, it detects the original font, checks whether that font is installed locally, and searches online for a match when needed so edits blend naturally into the original file."
-    ],
-    "highlights": [
-      "Modifies PDF text while preserving the original document structure",
-      "Detects source fonts and checks local system font availability",
-      "Searches online for missing fonts to maintain visual consistency"
-    ],
-    "tech": [
-      "Python",
-      "PDF Processing",
-      "Poppler",
-      "Automation"
-    ],
-    "thumbnail": "images/portfolio-9.jpg",
-    "media": "images/portfolio-9.jpg",
-    "github": "https://github.com/matheusdelimasilva/PDF_Edit"
+    "github": "https://github.com/matheusdelimasilva/DinoRunGameVHDL",
+    "art": "board",
+    "mediaCaption": "Project artwork · Arcade hardware",
+    "buildNotes": [
+      "I implemented movement, collision detection, and game state in VHDL.",
+      "The board outputs a 640 × 480 image at 60 Hz and reads a physical jump button."
+    ]
   },
   {
     "slug": "robotic-hand",
     "title": "Robotic Hand",
     "year": "2023",
-    "cardSummary": "A robotics build focused on mechanical actuation, sensing, and embedded control.",
-    "summary": "A hands-on robotics project exploring finger actuation, embedded control, and translating software commands into physical movement.",
+    "cardSummary": "A hardware experiment in turning code into finger movements.",
+    "summary": "I explored how to control individual fingers by connecting embedded software to a mechanical hand.",
     "description": [
       "The robotic hand project explored the intersection of mechanical design and embedded control, translating software logic into coordinated physical motion.",
       "Iterating directly on hardware meant accounting for real-world mechanical constraints, actuation timing, and physical tolerances across successive prototypes."
@@ -378,14 +427,20 @@
       "Hardware Prototyping"
     ],
     "thumbnail": "images/portfolio-5.jpg",
-    "media": "images/portfolio-5.jpg"
+    "media": "images/portfolio-5.jpg",
+    "art": "hand",
+    "mediaCaption": "Concept illustration · Robotic hand",
+    "buildNotes": [
+      "I connected software commands to the actuators driving the fingers.",
+      "Testing on the physical prototype helped me tune how the fingers moved together."
+    ]
   },
   {
     "slug": "web-scraping",
     "title": "E-Commerce Pricing Scraper",
     "year": "2022",
-    "cardSummary": "Automated Python scraping pipeline tracking prices across 18,000 products and 7 retailers.",
-    "summary": "An automated web-scraping and analytics pipeline collecting structured product pricing across 18,000 products and seven major e-commerce competitors.",
+    "cardSummary": "A daily price tracker for 18,000 products across seven retailers.",
+    "summary": "I automated a manual price comparison workflow at Bravium so the pricing team could work from fresh data every day.",
     "description": [
       "Built during my internship at Bravium, this scraping pipeline automated competitive price tracking across 18,000 products and seven e-commerce platforms.",
       "Replacing a multi-day manual tracking workflow with a daily automated run gave stakeholders fresher, structured pricing data for faster commercial decisions."
@@ -403,14 +458,20 @@
       "Automation"
     ],
     "thumbnail": "images/portfolio-6.jpg",
-    "media": "images/portfolio-6.jpg"
+    "media": "images/portfolio-6.jpg",
+    "art": "pricing",
+    "mediaCaption": "Project artwork · Price comparison",
+    "buildNotes": [
+      "The daily run compared prices for 18,000 products across seven retailers.",
+      "It replaced a manual comparison that used to take the team several days."
+    ]
   },
   {
     "slug": "image-processing-bot",
     "title": "Autonomous Image Processing Robot",
     "year": "2018",
-    "cardSummary": "State-funded autonomous driving robot combining computer vision and reinforcement learning.",
-    "summary": "A state-funded (FAPEMIG) autonomous robotics research project at IFTM combining computer vision, reinforcement learning, and onboard embedded hardware.",
+    "cardSummary": "A robot that uses a camera to find its way around.",
+    "summary": "At IFTM in Brazil, my research team combined onboard image processing with reinforcement learning to guide an autonomous robot.",
     "description": [
       "Led as a secondary-school student at IFTM in Brazil under a FAPEMIG state research grant, this project explored self-driving vehicle concepts using physical autonomous robot prototypes.",
       "The system integrated sensors, actuators, and onboard computing with image processing and reinforcement learning, and was awarded at the 6th Scientific Initiation and Technological Innovation Seminar (SIN VI)."
@@ -427,6 +488,12 @@
       "Robotics"
     ],
     "thumbnail": "images/portfolio-7.jpg",
-    "media": "images/portfolio-7.jpg"
+    "media": "images/portfolio-7.jpg",
+    "art": "rover",
+    "mediaCaption": "Portfolio photograph · Autonomous robot",
+    "buildNotes": [
+      "The robot combined camera input and reinforcement learning on its onboard computer.",
+      "Our FAPEMIG-funded project received an award at the SIN VI research seminar."
+    ]
   }
 ]
