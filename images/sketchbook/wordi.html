@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wordi</title>
+  <style>
+    :root {
+      --correct: #538d4e;
+      --present: #b59f3b;
+      --accent: #7b3fa0;
+      --absent: #3a3a3c;
+      --tile-border: #3a3a3c;
+      --tile-border-active: #565758;
+      --bg: #121213;
+      --text: #ffffff;
+      --key-bg: #818384;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      user-select: none;
+    }
+
+    header {
+      width: 100%;
+      max-width: 500px;
+      text-align: center;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--tile-border);
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    .legend {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      padding: 8px 0;
+      font-size: 0.7rem;
+      flex-wrap: wrap;
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .legend-swatch {
+      width: 14px;
+      height: 14px;
+      border-radius: 2px;
+    }
+
+    #board {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      padding: 20px 0;
+      flex-grow: 1;
+    }
+
+    .row {
+      display: flex;
+      gap: 5px;
+    }
+
+    .tile {
+      width: 62px;
+      height: 62px;
+      border: 2px solid var(--tile-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      transition: transform 0.1s;
+    }
+
+    .tile.filled {
+      border-color: var(--tile-border-active);
+      animation: pop 0.1s ease-in-out;
+    }
+
+    .tile.reveal {
+      animation: flip 0.5s ease forwards;
+    }
+
+    @keyframes pop {
+      50% { transform: scale(1.1); }
+    }
+
+    @keyframes flip {
+      0% { transform: rotateX(0deg); }
+      50% { transform: rotateX(90deg); }
+      100% { transform: rotateX(0deg); }
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      20%, 60% { transform: translateX(-5px); }
+      40%, 80% { transform: translateX(5px); }
+    }
+
+    .row.shake {
+      animation: shake 0.3s ease;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+
+    #keyboard {
+      padding: 10px 8px 20px;
+      width: 100%;
+      max-width: 500px;
+    }
+
+    .kb-row {
+      display: flex;
+      justify-content: center;
+      gap: 5px;
+      margin-bottom: 5px;
+    }
+
+    .key {
+      height: 58px;
+      min-width: 32px;
+      padding: 0 6px;
+      border: none;
+      border-radius: 4px;
+      background: var(--key-bg);
+      color: var(--text);
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-transform: uppercase;
+      transition: background 0.2s;
+      flex: 1;
+      max-width: 44px;
+    }
+
+    .key.wide {
+      min-width: 65px;
+      max-width: 65px;
+      font-size: 0.75rem;
+    }
+
+    .key.correct { background: var(--correct); }
+    .key.present { background: var(--present); }
+    .key.accent { background: var(--accent); }
+    .key.absent { background: var(--absent); }
+
+    #toast-container {
+      position: fixed;
+      top: 80px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 100;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .toast {
+      background: var(--text);
+      color: var(--bg);
+      padding: 12px 24px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      animation: fadeIn 0.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.7);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .overlay.show {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #1a1a1b;
+      border: 1px solid var(--tile-border-active);
+      border-radius: 8px;
+      padding: 28px 32px 32px;
+      max-width: 420px;
+      width: 90%;
+      text-align: center;
+    }
+
+    .modal-box h2 {
+      margin-bottom: 16px;
+      font-size: 1.3rem;
+    }
+
+    .modal-box p {
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: #ccc;
+    }
+
+    .modal-box button {
+      margin-top: 20px;
+      padding: 12px 32px;
+      background: var(--correct);
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Help modal specifics */
+    #help-modal .example-row {
+      display: flex;
+      justify-content: center;
+      gap: 5px;
+      margin: 10px 0 4px;
+    }
+
+    #help-modal .ex-tile {
+      width: 44px;
+      height: 44px;
+      border: 2px solid var(--tile-border-active);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    #help-modal .ex-label {
+      font-size: 0.8rem;
+      color: #aaa;
+      margin-bottom: 14px;
+      line-height: 1.4;
+    }
+
+    #help-modal hr {
+      border: none;
+      border-top: 1px solid var(--tile-border);
+      margin: 14px 0;
+    }
+
+    #help-modal .intro {
+      font-size: 0.95rem;
+      color: #ccc;
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+
+    .share-row {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .share-btn {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border: none;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .whatsapp-btn {
+      background: #25d366;
+      color: #fff;
+    }
+
+    .copy-btn {
+      background: #3a3a3c;
+      color: #fff;
+    }
+
+    .copy-btn:hover { background: #4a4a4e; }
+    .whatsapp-btn:hover { background: #1ebe5d; }
+
+    @media (max-width: 400px) {
+      .tile { width: 52px; height: 52px; font-size: 1.6rem; }
+      .key { height: 50px; font-size: 0.75rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div style="position:relative; display:inline-block;">
+      <h1>Wordi</h1>
+      <button id="help-btn" title="Como jogar" style="position:absolute;right:-36px;top:50%;transform:translateY(-50%);background:none;border:2px solid #888;border-radius:50%;width:28px;height:28px;color:#ccc;font-size:1rem;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;">?</button>
+    </div>
+    <div class="legend">
+      <div class="legend-item"><div class="legend-swatch" style="background:var(--correct)"></div> Certa</div>
+      <div class="legend-item"><div class="legend-swatch" style="background:var(--present)"></div> Posicao errada</div>
+      <div class="legend-item"><div class="legend-swatch" style="background:var(--accent)"></div> Acento diferente</div>
+      <div class="legend-item"><div class="legend-swatch" style="background:var(--absent)"></div> Ausente</div>
+    </div>
+  </header>
+  <div id="toast-container"></div>
+  <div id="board"><div class="row" style="background:;border-color:"><div class="tile" style="background:var(--present);border-color:var(--present)">a</div><div class="tile" style="background:var(--absent);border-color:var(--absent)">m</div><div class="tile" style="background:var(--absent);border-color:var(--absent)">i</div><div class="tile" style="background:var(--absent);border-color:var(--absent)">g</div><div class="tile" style="background:var(--absent);border-color:var(--absent)">o</div></div><div class="row" style="background:;border-color:"><div class="tile" style="background:var(--correct);border-color:var(--correct)">s</div><div class="tile" style="background:var(--absent);border-color:var(--absent)">o</div><div class="tile" style="background:var(--absent);border-color:var(--absent)">r</div><div class="tile" style="background:var(--absent);border-color:var(--absent)">t</div><div class="tile" style="background:var(--correct);border-color:var(--correct)">e</div></div><div class="row" style="background:;border-color:"><div class="tile" style="background:var(--correct);border-color:var(--correct)">s</div><div class="tile" style="background:var(--correct);border-color:var(--correct)">a</div><div class="tile" style="background:var(--accent);border-color:var(--accent)">u</div><div class="tile" style="background:var(--correct);border-color:var(--correct)">d</div><div class="tile" style="background:var(--correct);border-color:var(--correct)">e</div></div><div class="row" style="background:;border-color:"><div class="tile" style="background:;border-color:"></div><div class="tile" style="background:;border-color:"></div><div class="tile" style="background:;border-color:"></div><div class="tile" style="background:;border-color:"></div><div class="tile" style="background:;border-color:"></div></div><div class="row" style="background:;border-color:"><div class="tile" style="background:;border-color:"></div><div class="tile" style="background:;border-color:"></div><div class="tile" style="background:;border-color:"></div><div class="tile" style="background:;border-color:"></div><div class="tile" style="background:;border-color:"></div></div><div class="row" style="background:;border-color:"><div class="tile" style="background:;border-color:"></div><div class="tile" style="background:;border-color:"></div><div class="tile" style="background:;border-color:"></div><div class="tile" style="background:;border-color:"></div><div class="tile" style="background:;border-color:"></div></div></div>
+  <div id="keyboard"><div class="kb-row" style="background:;border-color:"><button class="key" style="background:;border-color:">q</button><button class="key" style="background:;border-color:">w</button><button class="key correct" style="background:;border-color:">e</button><button class="key absent" style="background:;border-color:">r</button><button class="key absent" style="background:;border-color:">t</button><button class="key" style="background:;border-color:">y</button><button class="key accent" style="background:;border-color:">u</button><button class="key absent" style="background:;border-color:">i</button><button class="key absent" style="background:;border-color:">o</button><button class="key" style="background:;border-color:">p</button></div><div class="kb-row" style="background:;border-color:"><button class="key correct" style="background:;border-color:">a</button><button class="key correct" style="background:;border-color:">s</button><button class="key correct" style="background:;border-color:">d</button><button class="key" style="background:;border-color:">f</button><button class="key absent" style="background:;border-color:">g</button><button class="key" style="background:;border-color:">h</button><button class="key" style="background:;border-color:">j</button><button class="key" style="background:;border-color:">k</button><button class="key" style="background:;border-color:">l</button></div><div class="kb-row" style="background:;border-color:"><button class="key wide" style="background:;border-color:">ENTER</button><button class="key" style="background:;border-color:">z</button><button class="key" style="background:;border-color:">x</button><button class="key" style="background:;border-color:">c</button><button class="key" style="background:;border-color:">v</button><button class="key" style="background:;border-color:">b</button><button class="key" style="background:;border-color:">n</button><button class="key absent" style="background:;border-color:">m</button><button class="key wide" style="background:;border-color:">⌫</button></div></div>
+
+  </body></html>

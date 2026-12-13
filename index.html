@@ -1,623 +1,384 @@
-<!DOCTYPE HTML>
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<title>Matheus Silva | Software Engineer</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="Matheus Silva — Software Engineer specializing in data infrastructure, machine learning systems, and full-stack analytics." />
-	<meta name="keywords" content="Matheus Silva, Software Engineer, Data Infrastructure, Machine Learning, Applied Materials, Tufts University, Portfolio" />
-	<meta name="author" content="Matheus Silva" />
-
-	<!-- Facebook and Twitter integration -->
-	<meta property="og:title" content="Matheus Silva | Software Engineer" />
-	<meta property="og:image" content="" />
-	<meta property="og:url" content="https://www.matheuslsilva.com/" />
-	<meta property="og:site_name" content="Matheus Silva" />
-	<meta property="og:description" content="Software Engineer specializing in data infrastructure, machine learning systems, and full-stack analytics." />
-	<meta name="twitter:title" content="Matheus Silva | Software Engineer" />
-	<meta name="twitter:image" content="" />
-	<meta name="twitter:url" content="https://www.matheuslsilva.com/" />
-	<meta name="twitter:card" content="summary" />
-
-	<link href="https://fonts.googleapis.com/css?family=Space+Mono" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css?family=Kaushan+Script" rel="stylesheet">
-
-	<!-- Animate.css -->
-	<link rel="stylesheet" href="css/animate.css">
-	<!-- Icomoon Icon Fonts-->
-	<link rel="stylesheet" href="css/icomoon.css">
-	<!-- Bootstrap  -->
-	<link rel="stylesheet" href="css/bootstrap.css">
-	<!-- Font Awesome  -->
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
-	<!-- Theme style  -->
-	<link rel="stylesheet" href="css/style.css">
-
-	<!-- Modernizr JS -->
-	<script src="js/modernizr-2.6.2.min.js"></script>
-	<!-- FOR IE9 below -->
-	<!--[if lt IE 9]>
-	<script src="js/respond.min.js"></script>
-	<![endif]-->
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Matheus Silva | Software Engineer</title>
+  <meta name="author" content="Matheus Silva">
+  <meta name="description" content="Software engineer at Applied Materials. Explore my work in data systems, machine learning, robotics, and games.">
+  <link rel="canonical" href="https://www.matheuslsilva.com/">
+  <meta property="og:title" content="Matheus Silva | Software Engineer">
+  <meta property="og:description" content="Projects and experience in data systems, machine learning, robotics, and games.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.matheuslsilva.com/">
+  <meta property="og:image" content="https://www.matheuslsilva.com/images/user-3.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="css/sketchbook.css">
+  <link rel="preload" href="data/projects.json" as="fetch" crossorigin>
+  <script defer src="js/sketchbook/peach.js"></script>
+  <script defer src="js/sketchbook/desk.js"></script>
+  <script defer src="js/sketchbook/scene.js"></script>
+  <script defer src="js/main.js"></script>
 </head>
-
 <body>
+  <main id="home">
+    <section class="hero" aria-labelledby="greeting">
+      <div class="harbor">
+        <img class="background" fetchpriority="high" src="images/sketchbook/harbor.webp" width="1536" height="1024" alt="">
+        <div class="sky" aria-hidden="true"></div>
+        <div id="sundown" aria-hidden="true">
+          <svg viewBox="0 0 1536 716" width="100%" height="100%">
+            <defs>
+              <linearGradient id="evening" x2="0" y2="1">
+                <stop stop-color="#482453" stop-opacity=".73"/>
+                <stop offset=".41" stop-color="#cc5c75" stop-opacity=".6"/>
+                <stop offset=".61" stop-color="#ff9052" stop-opacity=".86"/>
+                <stop offset=".69" stop-color="#ffd167" stop-opacity=".84"/>
+                <stop offset=".72" stop-color="#ef714a" stop-opacity=".03"/>
+                <stop offset=".84" stop-color="#ef5880" stop-opacity=".17"/>
+                <stop offset="1" stop-color="#f9af77" stop-opacity="0"/>
+              </linearGradient>
+              <radialGradient id="glory"><stop stop-color="#ffeb84"/><stop offset="1" stop-color="#ff874300"/></radialGradient>
+            </defs>
+            <defs>
+              <clipPath id="window-sky">
+                <path d="M92 0H1502L1386 336L1371 326L1348 317L1340 289L1326 276L1306 281L1294 289L1284 325L1244 339L1216 375L1216 397L1253 418L1315 435L1358 435L1350 458L1317 451L1288 458L1255 450L1238 458L1187 459L1168 467L1144 463L1111 455L1070 469L1068 433L1078 427L1075 414L1060 397L1048 412L1040 426L1051 432L1048 467L1019 471L991 479L956 492L917 488L902 494L870 489L845 494L800 482L782 483L766 492L741 487L709 494L675 489L629 493L603 480L562 473L522 470L494 457L461 462L426 469L380 430L322 431L322 401L329 391L317 385L317 364L306 364L305 386L298 386L298 365L287 365L282 392L259 390L237 371L219 334L182 325L165 306L143 311L113 327L48 89Z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#window-sky)">
+              <rect width="1536" height="716" fill="url(#evening)"/>
+              <ellipse cx="773" cy="471" rx="245" ry="112" fill="url(#glory)" opacity=".78"/>
+              <path fill="#ffef98" d="M735 496v-39h5v-8h5v-6h8v-5h9v-4h22v4h9v5h8v6h5v8h5v39Z"/>
+              <path fill="#ffcf70" d="M727 466h68v3h-68zm51-10h66v3h-66zM684 475h169v4H684z"/>
+            </g>
+            <path fill="#ff964c" opacity=".26" d="M447 508H990L1072 515H1324L1316 580L1130 574L1060 588L1038 612H846L748 589L704 556L620 535L562 565L447 540Z"/>
+            <path fill="#ffe795" opacity=".85" d="M742 506h39v3h-39zm18 7h41v4h-41zm-22 9h37v3h-37zm27 5h26v3h-26zm-10 13h33v3h-33zm-18 10h27v3h-27zm13 8h31v4h-31z"/>
+          </svg>
+        </div>
+        <button id="lamp" type="button" aria-label="Desk lamp" aria-pressed="true" aria-describedby="lamp-hint">
+          <span id="lamp-hint">Switch to sunset</span>
+          <span class="pull" aria-hidden="true"></span>
+        </button>
+        <canvas id="weather" width="768" height="358" aria-hidden="true"></canvas>
+        <a id="coffee" class="object" href="#about" aria-label="About me"></a>
+        <a id="laptop" class="object" href="https://github.com/matheusdelimasilva" target="_blank" rel="noopener" aria-label="Open my GitHub profile in a new tab"></a>
+        <button id="peach" aria-label="Wake Peach, my Pomeranian" aria-pressed="false" type="button">
+          <canvas id="pup" width="104" height="58" aria-hidden="true"></canvas>
+        </button>
+      </div>
+      <div class="plane" aria-hidden="true"></div>
+      <header>
+        <a class="name" href="#home"><span class="avatar"></span>Matheus Silva</a>
+        <button id="toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+        <nav id="nav" aria-label="Main">
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a href="https://github.com/matheusdelimasilva" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="experience-link" href="#experience">Experience ↓</a>
+        </nav>
+      </header>
+      <div class="intro">
+        <h1 id="greeting">Hi, I’m Matheus.</h1>
+        <p>I’m a software engineer at Applied Materials.<br>I build data systems, robots, and games.</p>
+        <a class="primary" href="#projects">See my projects <span aria-hidden="true">↘</span></a>
+      </div>
+    </section>
 
-	<div class="fh5co-loader"></div>
+    <section id="projects" aria-labelledby="project-title">
+      <h2 id="project-title">Selected projects</h2>
+      <p id="project-status" role="status"></p>
+      <noscript><a href="https://github.com/matheusdelimasilva">Browse my projects on GitHub ↗</a></noscript>
+      <div class="grid" id="featured"></div>
+      <div id="more" hidden inert>
+        <div class="preview-strip" aria-hidden="true"></div>
+        <div class="grid" id="archive"></div>
+      </div>
+      <button id="show-all" hidden class="primary" aria-expanded="false" aria-controls="more">
+        <span>View all</span><span aria-hidden="true">↓</span>
+      </button>
+    </section>
 
-	<div id="page">
-		<header id="fh5co-header" class="fh5co-cover js-fullheight" role="banner"
-			style="background-image:url(images/cover_bg_3.jpg);" data-stellar-background-ratio="0.5">
-			<div class="overlay"></div>
-			<div class="container">
-				<div class="row">
-					<div class="col-md-8 col-md-offset-2 text-center">
-						<div class="display-t js-fullheight">
-							<div class="display-tc js-fullheight animate-box" data-animate-effect="fadeIn">
-								<div class="profile-thumb" style="background: url(images/user-3.jpg);"></div>
-								<h1>
-									< Matheus Silva>
-								</h1>
-								<h3><span>Software Engineer</span></h3>
-								<p>
-								<ul class="fh5co-social-icons">
-									<li><a href="https://www.linkedin.com/in/matheusdelimasilva/" target="_blank"><i
-												class="icon-linkedin2"></i></a></li>
-									<li><a href="https://github.com/matheusdelimasilva" target="_blank"><i class="icon-github2"></i></a>
-									</li>
-									<li><a href="resume/MatheusSilvaResume.pdf" target="_blank"><i class="icon-file-text"></i></a></li>
-								</ul>
-								</p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</header>
+    <div class="notebook">
+      <section id="about" aria-labelledby="about-heading" tabindex="-1">
+        <figure class="portrait">
+          <img loading="lazy" src="images/user-3.jpg" width="799" height="799" alt="Matheus Silva">
+          <figcaption>Oi! That’s me.</figcaption>
+        </figure>
+        <div class="bio">
+          <h2 id="about-heading">About me</h2>
+          <p>I grew up in Brazil, went to school in Singapore, and came to Massachusetts to study computer engineering and physics at Tufts.</p>
+          <p>At Applied Materials, I build software that helps engineers spot trouble in the machines that make computer chips. Sometimes the first clue is a change in a motor signal. Sometimes it’s a line in an engineer’s shift notes.</p>
+          <p>After work, I build games and little robots. The Pomeranian asleep by the window is Peach.</p>
+          <a class="ink-link" href="#contact">Get in touch ↘</a>
+        </div>
+      </section>
 
-		<div id="fh5co-about" class="animate-box">
-			<div class="container">
-				<div class="row">
-					<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
-						<h2>About Me</h2>
-					</div>
-				</div>
-				<div class="row">
-					<div class="col-md-4">
-						<ul class="info">
-							<li><span class="first-block">Full Name:</span><span class="second-block">Matheus Silva</span></li>
-							<li><span class="first-block">Phone:</span><span class="second-block">+1 (781) 475-0513</span></li>
-							<li><span class="first-block">Email:</span><span class="second-block">matheus.ptc.mg@gmail.com</span></li>
-							<li><span class="first-block">Website:</span><span class="second-block">www.matheuslsilva.com</span></li>
-							<li><span class="first-block">Location:</span><span class="second-block">Medford, MA</span></li>
-						</ul>
-					</div>
-					<div class="col-md-8">
-						<h2>Hello There!</h2>
-						<p>I'm a Software Engineer at Applied Materials, where I've owned and built a predictive analytics platform from its first demo to production across 18 global semiconductor customers. I focus on data-intensive backend infrastructure, interactive analytics tooling, and working directly with engineers and customers to turn feedback into shipped software.
-						</p>
-						<p>I graduated Cum Laude from Tufts University with a B.S. in Computer Engineering and Physics as a Davis United World College Scholar and Fundação Estudar Tech Fellow. Originally from Brazil, I've lived and studied across Brazil, Singapore, and the United States, and I'm fluent in English, Portuguese, and Spanish.
-						</p>
-						<p>
-						<ul class="fh5co-social-icons">
-							<li><a href="https://www.linkedin.com/in/matheusdelimasilva/"><i class="icon-linkedin2"></i></a></li>
-							<li><a href="https://github.com/matheusdelimasilva"><i class="icon-github2"></i></a></li>
-							<li><a href="resume/MatheusSilvaResume.pdf"><i class="icon-file-text2"></i></a></li>
-						</ul>
-						</p>
-					</div>
-				</div>
-			</div>
-		</div>
+      <section id="interests" aria-labelledby="interest-heading">
+        <h2 id="interest-heading">My interests</h2>
+        <div class="interests">
+          <article>
+            <svg viewBox="0 0 112 78" aria-hidden="true">
+              <path d="M20 6Q12 31 20 64Q55 68 94 60M26 53Q49 52 58 32T94 16" stroke-dasharray="5 6"/>
+              <path d="M23 58Q42 29 54 40T93 11M84 15L94 9L95 21"/>
+              <g class="accent"><circle cx="31" cy="45" r="3"/><circle cx="48" cy="34" r="3"/><circle cx="63" cy="49" r="3"/><circle cx="74" cy="27" r="3"/><path d="M3 25l7 1m-4-4v8M97 40l10-1m-5-5v10"/></g>
+            </svg>
+            <h3>Machine learning &amp; AI</h3>
+            <p>Can a model catch a worn part before a machine stops? I like pairing sensor data with the physics of the machine.</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 112 78" aria-hidden="true">
+              <path d="M7 15Q12 6 41 10C64 16 27 27 7 15L9 52Q27 64 47 52L46 16M8 27Q26 37 46 27M9 40Q25 49 47 39M64 33L102 31L105 63L65 65Z"/>
+              <path class="accent" d="M48 21Q68 7 82 24M73 23l10 2l-1-10M72 43l6 5l-6 6m10 1h12M24 67l6 5l8-6"/>
+            </svg>
+            <h3>Software &amp; data systems</h3>
+            <p>I like following a measurement all the way from a sensor to the chart an engineer uses to make a decision.</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 112 78" aria-hidden="true">
+              <path d="M23 26Q46 21 83 23L87 56Q58 61 25 58ZM53 23L50 12M23 32H16L17 48L24 47M85 32L93 30L94 45L87 47M36 60L37 69L47 68V60M66 59V67L76 66L75 59"/>
+              <g class="accent"><circle cx="50" cy="8" r="4"/><circle cx="42" cy="38" r="4"/><circle cx="66" cy="37" r="4"/><path d="M48 47Q55 54 62 46M92 18L99 11M98 25L107 22M13 20L6 15"/></g>
+            </svg>
+            <h3>Robotics &amp; hardware</h3>
+            <p>Give me a camera, a few motors, and a tiny board. I’ll try to get a robot to find its own way around.</p>
+          </article>
+        </div>
+      </section>
 
-		<div id="fh5co-features" class="animate-box">
-			<div class="container">
-				<div class="services-padding">
-					<div class="row">
-						<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
-							<h2>My Interests</h2>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-4 text-center">
-							<div class="feature-left">
-								<span class="icon">
-									<i class="fab fa-python"></i>
-								</span>
-								<div class="feature-copy">
-									<h3>Machine Learning &amp; AI</h3>
-									<p>Productionizing predictive models and physics-based digital twins, and building LLM and embedding pipelines for real-world engineering data.</p>
-								</div>
-							</div>
-						</div>
+      <section id="experience" aria-labelledby="experience-heading">
+        <div class="section-title">
+          <h2 id="experience-heading">My Experience</h2>
+          <a class="ink-link" href="resume/MatheusSilvaResume.pdf" target="_blank" rel="noopener">Résumé PDF ↗</a>
+        </div>
+        <div class="timeline" id="work">
+          <h3>Work Experience</h3>
+          <div class="track" aria-hidden="true"></div>
+          <article class="entry" tabindex="0">
+            <span class="marker" aria-hidden="true"></span>
+            <span class="date">Jun 2024 – Now</span>
+            <div>
+              <h4>Applied Materials</h4>
+              <p class="role">Software Engineer</p>
+              <div class="note">
+                <div class="note-body">
+                  <svg aria-hidden="true" viewBox="0 0 44 44">
+                    <path class="rim" d="M20 2C49 -1 49 41 24 42C-4 44 -5 4 21 2Q30 1 36 8"/>
+                    <path d="M13 13L22 10L31 14L34 23L29 31L19 33L11 26ZM15 14L29 30M12 22L22 32M23 11L33 22M29 14L15 28M33 20L21 32M22 11L12 21"/>
+                  </svg>
+                  <p>I took a predictive analytics platform from its first demo to more than 150 machines at 18 customers. I rebuilt the data pipeline so engineers could see their first results up to 80% sooner.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="entry" tabindex="0">
+            <span class="marker" aria-hidden="true"></span>
+            <span class="date">2021 – 2024</span>
+            <div>
+              <h4>Tufts Robotics Club</h4>
+              <p class="role">Club Leader &amp; Budget Manager</p>
+              <div class="note">
+                <div class="note-body">
+                  <svg aria-hidden="true" viewBox="0 0 44 44">
+                    <path class="rim" d="M20 2C49 -1 49 41 24 42C-4 44 -5 4 21 2Q30 1 36 8"/>
+                    <path d="M11 17Q22 14 33 16L34 30L12 31ZM21 15L20 10M18 9Q20 5 22 9Q21 12 18 9M17 21V23M27 21V23M19 26Q22 29 25 26M11 20H8V26H11M33 20H36V26H33"/>
+                  </svg>
+                  <p>I managed a $50,000 annual budget, ran workshops for over 60 members, and helped student teams teach their robots to navigate on their own.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="entry" tabindex="0">
+            <span class="marker" aria-hidden="true"></span>
+            <span class="date">2022 – 2023</span>
+            <div>
+              <h4>Bravium</h4>
+              <p class="role">Data Science Intern</p>
+              <div class="note">
+                <div class="note-body">
+                  <svg aria-hidden="true" viewBox="0 0 44 44">
+                    <path class="rim" d="M20 2C49 -1 49 41 24 42C-4 44 -5 4 21 2Q30 1 36 8"/>
+                    <path d="M11 13V32L34 31M16 28V23H19V28ZM23 28V19H26V28ZM30 28V14H33V28ZM13 19L20 13L23 15L30 9M25 9L31 8L30 12"/>
+                  </svg>
+                  <p>I automated daily price checks for 18,000 products across seven retailers and built Python desktop tools for the people who used those prices.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="entry" tabindex="0">
+            <span class="marker" aria-hidden="true"></span>
+            <span class="date">2021 – 2022</span>
+            <div>
+              <h4>LEGO Foundation</h4>
+              <p class="role">Project Assistant</p>
+              <div class="note">
+                <div class="note-body">
+                  <svg aria-hidden="true" viewBox="0 0 44 44">
+                    <path class="rim" d="M20 2C49 -1 49 41 24 42C-4 44 -5 4 21 2Q30 1 36 8"/>
+                    <path d="M9 18L23 12L35 17L21 24ZM9 18L10 28L21 34L35 27V17M21 24V34M14 16V14Q16 12 18 14V16Q16 18 14 16M22 18V16Q24 14 26 16V18Q24 20 22 18"/>
+                  </svg>
+                  <p>I wrote robotics lessons for LEGO and Arduino kits and helped run workshops with educators and students across five countries.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="entry" tabindex="0">
+            <span class="marker" aria-hidden="true"></span>
+            <span class="date">2020 – 2021</span>
+            <div>
+              <h4>BTG Pactual</h4>
+              <p class="role">Networks &amp; Infrastructure Intern</p>
+              <div class="note">
+                <div class="note-body">
+                  <svg aria-hidden="true" viewBox="0 0 44 44">
+                    <path class="rim" d="M20 2C49 -1 49 41 24 42C-4 44 -5 4 21 2Q30 1 36 8"/>
+                    <path d="M18 10H27V17H18ZM9 27H18V34H9ZM26 27H35V34H26ZM22 17V22M13 27V22H31V27"/>
+                  </svg>
+                  <p>I built web apps that let the infrastructure team monitor the network in real time using Python and REST APIs.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="entry" tabindex="0">
+            <span class="marker" aria-hidden="true"></span>
+            <span class="date">2018 – 2019</span>
+            <div>
+              <h4>IFTM</h4>
+              <p class="role">Lead Researcher</p>
+              <div class="note">
+                <div class="note-body">
+                  <svg aria-hidden="true" viewBox="0 0 44 44">
+                    <path class="rim" d="M20 2C49 -1 49 41 24 42C-4 44 -5 4 21 2Q30 1 36 8"/>
+                    <path d="M12 25V19H32V26M16 27H28M10 27A4 4 0 1 1 18 27A4 4 0 1 1 10 27M26 27A4 4 0 1 1 34 27A4 4 0 1 1 26 27M20 19V15H16V10H27V15H23V19"/>
+                  </svg>
+                  <p>In high school, I led a funded research project on autonomous robots. We used cameras, sensors, and reinforcement learning to help our prototypes navigate.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="timeline" id="education">
+          <h3>Education</h3>
+          <div class="track" aria-hidden="true"></div>
+          <article class="entry" tabindex="0">
+            <span class="marker" aria-hidden="true"></span>
+            <span class="date">2025</span>
+            <div>
+              <h4>MIT</h4>
+              <p class="role">Professional Certificate in Data Science &amp; Machine Learning</p>
+              <div class="note">
+                <div class="note-body">
+                  <svg aria-hidden="true" viewBox="0 0 44 44">
+                    <path class="rim" d="M20 2C49 -1 49 41 24 42C-4 44 -5 4 21 2Q30 1 36 8"/>
+                    <path d="M11 11V32H34M14 27L19 18L24 23L33 11M28 11H33V16M14 21L15 20M25 16L26 15M30 26L31 25"/>
+                  </svg>
+                  <p>I completed the program <em>Data Science and Machine Learning: Making Data-Driven Decisions</em>.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="entry" tabindex="0">
+            <span class="marker" aria-hidden="true"></span>
+            <span class="date">2020 – 2024</span>
+            <div>
+              <h4>Tufts University</h4>
+              <p class="role">B.S. in Computer Engineering and Physics</p>
+              <div class="note">
+                <div class="note-body">
+                  <svg aria-hidden="true" viewBox="0 0 44 44">
+                    <path class="rim" d="M20 2C49 -1 49 41 24 42C-4 44 -5 4 21 2Q30 1 36 8"/>
+                    <path d="M8 18L22 11L37 17L22 24ZM14 21L15 28Q22 33 30 28V21M35 19V28L33 31H37Z"/>
+                  </svg>
+                  <p>I graduated cum laude as a Davis United World College Scholar and Fundação Estudar Tech Fellow.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="entry" tabindex="0">
+            <span class="marker" aria-hidden="true"></span>
+            <span class="date">2018 – 2020</span>
+            <div>
+              <h4>UWC South East Asia</h4>
+              <p class="role">Bilingual International Baccalaureate</p>
+              <div class="note">
+                <div class="note-body">
+                  <svg aria-hidden="true" viewBox="0 0 44 44">
+                    <path class="rim" d="M20 2C49 -1 49 41 24 42C-4 44 -5 4 21 2Q30 1 36 8"/>
+                    <path d="M10 22A12 12 0 1 1 34 22A12 12 0 1 1 10 22M21 10C14 16 15 27 22 34M22 10C30 16 30 27 22 34M10 22H34M13 15Q22 19 31 15M13 29Q22 25 31 29"/>
+                  </svg>
+                  <p>In Singapore, I studied physics, mathematics, computer science, English, Portuguese literature, and psychology.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="entry" tabindex="0">
+            <span class="marker" aria-hidden="true"></span>
+            <span class="date">2016 – 2018</span>
+            <div>
+              <h4>IFTM, Brazil</h4>
+              <p class="role">High School Diploma &amp; A.S. in Electronics</p>
+              <div class="note">
+                <div class="note-body">
+                  <svg aria-hidden="true" viewBox="0 0 44 44">
+                    <path class="rim" d="M20 2C49 -1 49 41 24 42C-4 44 -5 4 21 2Q30 1 36 8"/>
+                    <path d="M14 14H30V30H14ZM18 18H26V26H18ZM17 10V14M22 10V14M27 10V14M17 30V34M22 30V34M27 30V34M10 17H14M10 22H14M10 27H14M30 17H34M30 22H34M30 27H34"/>
+                  </svg>
+                  <p>I studied circuit design and embedded systems and built my first autonomous robot prototypes.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
 
-						<div class="col-md-4 text-center">
-							<div class="feature-left">
-								<span class="icon">
-									<i class="fas fa-microchip"></i>
-								</span>
-								<div class="feature-copy">
-									<h3>Software &amp; Data Systems</h3>
-									<p>Designing end-to-end platforms, concurrent data pipelines, interactive analytics dashboards, and resilient on-premises deployments.</p>
-								</div>
-							</div>
-
-						</div>
-						<div class="col-md-4 text-center">
-							<div class="feature-left">
-								<span class="icon">
-									<i class="fas fa-robot"></i>
-								</span>
-								<div class="feature-copy">
-									<h3>Robotics &amp; Hardware</h3>
-									<p>Bridging software and physical systems through embedded programming, computer vision, and hands-on robotics projects.</p>
-								</div>
-							</div>
-						</div>
-					</div>
-					<div class="row">
-						<!-- <div class="col-md-4 text-center">
-
-						<div class="feature-left">
-							<span class="icon">
-								<i class="fas fa-project-diagram"></i>
-							</span>
-							<div class="feature-copy">
-								<h3>Machine Learning</h3>
-								<p>Facilis ipsum reprehenderit nemo molestias. Aut cum mollitia reprehenderit.</p>
-							</div>
-						</div>
-
-					</div> -->
-					</div>
-				</div>
-			</div>
-		</div>
-
-		<div id="fh5co-resume" class="fh5co-bg-color">
-			<div class="container">
-				<div class="row animate-box">
-					<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
-						<h2>My Resume</h2>
-					</div>
-				</div>
-				<div class="row">
-					<div class="col-md-12 col-md-offset-0">
-						<ul class="timeline">
-							<li class="timeline-heading text-center animate-box">
-								<div>
-									<h3>Work Experience</h3>
-								</div>
-							</li>
-							<!-- Applied Materials -->
-							<li class="animate-box timeline-unverted">
-								<div class="timeline-badge"><i class="icon-suitcase"></i></div>
-								<div class="timeline-panel">
-									<div class="timeline-heading">
-										<h3 class="timeline-title">Software Engineer</h3>
-										<span class="company">Applied Materials - Jun 2024 - Present</span>
-									</div>
-									<div class="timeline-body">
-										<ul>
-											<li>Own the full-stack infrastructure (backend, databases, dashboards, observability, and on-prem deployment) of a predictive analytics platform taken from first demo to production across 18 global semiconductor customers and 150+ tools.</li>
-											<li>Productionize physics-based digital twins and ensemble time-series models developed with domain experts, building the orchestration and visualization workflows that run them in air-gapped environments.</li>
-											<li>Redesigned a batch processing workflow into a concurrent producer-consumer pipeline, cutting worst-case startup time to first insights by 80%.</li>
-											<li>Built an LLM and embedding clustering pipeline to surface recurring customer issues from engineers' shift notes, and collaborate directly with customers to iterate on platform features.</li>
-										</ul>
-									</div>
-								</div>
-							</li>
-							<!-- Bravium -->
-							<li class="timeline-inverted animate-box">
-								<div class="timeline-badge"><i class="icon-suitcase"></i></div>
-								<div class="timeline-panel">
-									<div class="timeline-heading">
-										<h3 class="timeline-title">Data Science Intern</h3>
-										<span class="company">Bravium - Jul 2022 - Aug 2023</span>
-									</div>
-									<div class="timeline-body">
-										<ul>
-											<li>Built automated web-scraping and pricing analytics tools covering 18,000 products across seven e-commerce competitors, turning a multi-day manual workflow into a daily automated run.</li>
-											<li>Designed desktop GUIs in Python (Tkinter/PyQt) for operational data analysis, pricing workflows, and task automation.</li>
-											<li>Delivered tailored software tools for both commercial and internal strategic use.</li>
-										</ul>
-									</div>
-								</div>
-							</li>
-							<!-- LEGO -->
-							<li class="animate-box timeline-unverted">
-								<div class="timeline-badge"><i class="icon-suitcase"></i></div>
-								<div class="timeline-panel">
-									<div class="timeline-heading">
-										<h3 class="timeline-title">Project Assistant</h3>
-										<span class="company">LEGO Foundation - May 2021 - May 2022</span>
-									</div>
-									<div class="timeline-body">
-										<ul>
-											<li>Created educational materials and hands-on activities for LEGO and Arduino robotics kits.</li>
-											<li>Developed introductory IoT, machine learning, and entry-level programming lessons.</li>
-											<li>Facilitated and coordinated workshops and meetings with educators and students across five countries.</li>
-										</ul>
-									</div>
-								</div>
-							</li>
-							<!-- BTG -->
-							<li class="timeline-inverted animate-box">
-								<div class="timeline-badge"><i class="icon-suitcase"></i></div>
-								<div class="timeline-panel">
-									<div class="timeline-heading">
-										<h3 class="timeline-title">Networks and Infrastructure Intern</h3>
-										<span class="company">BTG Pactual - Sep 2020 - Mar 2021</span>
-									</div>
-									<div class="timeline-body">
-										<ul>
-											<li>Developed web applications for real-time network monitoring using Python and REST API integrations.</li>
-											<li>Collaborated with cross-functional teams to align internal tools with network specifications and user requirements.</li>
-											<li>Tested, validated, and troubleshot monitoring tools alongside developers to resolve reliability issues.</li>
-										</ul>
-									</div>
-								</div>
-							</li>
-							<!-- Robotics -->
-							<li class="animate-box timeline-unverted">
-								<div class="timeline-badge"><i class="icon-suitcase"></i></div>
-								<div class="timeline-panel">
-									<div class="timeline-heading">
-										<h3 class="timeline-title">Club Leader &amp; Budget Manager</h3>
-										<span class="company">Tufts Robotics Club - Sep 2021 - May 2024</span>
-									</div>
-									<div class="timeline-body">
-										<ul>
-											<li>Managed a $50,000 annual budget to fund club events, competitions, and student hardware builds.</li>
-											<li>Mentored student teams competing in events such as NRHL and PacBot, focusing on image processing, machine learning, and autonomous navigation.</li>
-											<li>Led software and hardware development workshops for 60+ club members.</li>
-										</ul>
-									</div>
-								</div>
-							</li>
-							<!-- Research -->
-							<li class="timeline-inverted animate-box">
-								<div class="timeline-badge"><i class="icon-suitcase"></i></div>
-								<div class="timeline-panel">
-									<div class="timeline-heading">
-										<h3 class="timeline-title">Lead Researcher</h3>
-										<span class="company">Federal Institute of Science and Technology (IFTM) - Jan 2018 - Jan 2019</span>
-									</div>
-									<div class="timeline-body">
-										<ul>
-											<li>Led a state-funded (FAPEMIG) autonomous robotics research project as a secondary-school student.</li>
-											<li>Built physical autonomous driving robot prototypes combining sensors, actuators, onboard computing, image processing, and reinforcement learning.</li>
-											<li>Awarded at the 6th Scientific Initiation and Technological Innovation Seminar (SIN VI).</li>
-										</ul>
-									</div>
-								</div>
-							</li>
-
-							<br>
-							<!-- Education -->
-							<li class="timeline-heading text-center animate-box">
-								<div>
-									<h3>Education</h3>
-								</div>
-							</li>
-							<!-- MIT -->
-							<li class="animate-box timeline-unverted">
-								<div class="timeline-badge"><i class="icon-graduation-cap"></i></div>
-								<div class="timeline-panel">
-									<div class="timeline-heading">
-										<h3 class="timeline-title">Professional Certificate in Data Science &amp; Machine Learning</h3>
-										<span class="company">MIT - 2025</span>
-									</div>
-									<div class="timeline-body">
-										<ul>
-											<li>Data Science and Machine Learning: Making Data-Driven Decisions.</li>
-										</ul>
-									</div>
-								</div>
-							</li>
-							<!-- Tufts -->
-							<li class="timeline-inverted animate-box">
-								<div class="timeline-badge"><i class="icon-graduation-cap"></i></div>
-								<div class="timeline-panel">
-									<div class="timeline-heading">
-										<h3 class="timeline-title">B.S. in Computer Engineering and Physics</h3>
-										<span class="company">Tufts University - Sep 2020 - May 2024</span>
-									</div>
-									<div class="timeline-body">
-										<ul>
-											<li>Graduated Cum Laude; Dean's List (2020 - 2024).</li>
-											<li>Davis United World College Scholar (Full-ride Scholarship Recipient).</li>
-											<li>Fundação Estudar Tech Fellow.</li>
-											<li>Tufts Robotics Club Leader &amp; Budget Manager.</li>
-										</ul>
-									</div>
-								</div>
-							</li>
-							<!-- UWCSEA -->
-							<li class="animate-box timeline-unverted">
-								<div class="timeline-badge"><i class="icon-graduation-cap"></i></div>
-								<div class="timeline-panel">
-									<div class="timeline-heading">
-										<h3 class="timeline-title">International Baccalaureate (IB)</h3>
-										<span class="company">UWC South East Asia (Singapore) - 2018 - 2020</span>
-									</div>
-									<div class="timeline-body">
-										<ul>
-											<li>Bilingual International Baccalaureate Diploma Programme (top 10% worldwide).</li>
-											<li>Coursework in Physics, Mathematics, Computer Science, English, Portuguese Literature, and Psychology.</li>
-										</ul>
-									</div>
-								</div>
-							</li>
-							<!-- IFTM -->
-							<li class="timeline-inverted animate-box">
-								<div class="timeline-badge"><i class="icon-graduation-cap"></i></div>
-								<div class="timeline-panel">
-									<div class="timeline-heading">
-										<h3 class="timeline-title">High School Diploma &amp; A.S. in Electronics</h3>
-										<span class="company">IFTM (Brazil) - 2016 - 2018</span>
-									</div>
-									<div class="timeline-body">
-										<ul>
-											<li>Selective federal technical high school; ranked in the top 1% of class.</li>
-											<li>Technical specialization in circuit design, embedded systems, and electronics fundamentals.</li>
-											<li>State-funded autonomous robotics research project awarded at SIN VI.</li>
-										</ul>
-									</div>
-								</div>
-							</li>
-						</ul>
-					</div>
-				</div>
-			</div>
-		</div>
-
-
-
-
-
-
-		<!-- <div id="fh5co-work" class="fh5co-bg-dark">
-		<div class="container">
-			<div class="row animate-box">
-				<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
-					<h2>Work</h2>
-				</div>
-			</div>
-			<div class="row">
-				<div class="col-md-3 text-center col-padding animate-box">
-					<a href="#" class="work" style="background-image: url(images/portfolio-1.jpg);">
-						<div class="desc">
-							<h3>Project Name</h3>
-							<span>Illustration</span>
-						</div>
-					</a>
-				</div>
-				<div class="col-md-3 text-center col-padding animate-box">
-					<a href="#" class="work" style="background-image: url(images/portfolio-2.jpg);">
-						<div class="desc">
-							<h3>Project Name</h3>
-							<span>Brading</span>
-						</div>
-					</a>
-				</div>
-				<div class="col-md-3 text-center col-padding animate-box">
-					<a href="#" class="work" style="background-image: url(images/portfolio-3.jpg);">
-						<div class="desc">
-							<h3>Project Name</h3>
-							<span>Illustration</span>
-						</div>
-					</a>
-				</div>
-				<div class="col-md-3 text-center col-padding animate-box">
-					<a href="#" class="work" style="background-image: url(images/portfolio-4.jpg);">
-						<div class="desc">
-							<h3>Project Name</h3>
-							<span>Design</span>
-						</div>
-					</a>
-				</div>
-				<div class="col-md-3 text-center col-padding animate-box">
-					<a href="#" class="work" style="background-image: url(images/portfolio-5.jpg);">
-						<div class="desc">
-							<h3>Project Name</h3>
-							<span>Website</span>
-						</div>
-					</a>
-				</div>
-				<div class="col-md-3 text-center col-padding animate-box">
-					<a href="#" class="work" style="background-image: url(images/portfolio-6.jpg);">
-						<div class="desc">
-							<h3>Project Name</h3>
-							<span>Illustration</span>
-						</div>
-					</a>
-				</div>
-				<div class="col-md-3 text-center col-padding animate-box">
-					<a href="#" class="work" style="background-image: url(images/portfolio-7.jpg);">
-						<div class="desc">
-							<h3>Project Name</h3>
-							<span>Brading</span>
-						</div>
-					</a>
-				</div>
-				<div class="col-md-3 text-center col-padding animate-box">
-					<a href="#" class="work" style="background-image: url(images/portfolio-8.jpg);">
-						<div class="desc">
-							<h3>Project Name</h3>
-							<span>Illustration</span>
-						</div>
-					</a>
-				</div>
-			</div>
-		</div> a4b6dc
-	</div> -->
-
-		<div id="fh5co-blog" class="fh5co-bg-dark">
-			<div class="container">
-				<div class="row animate-box">
-					<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
-						<h2>Projects</h2>
-						<p style="color: #cfc9dc;">Things I've built!</p>
-					</div>
-				</div>
-				<div id="projects-grid" class="row"></div>
-				<div class="row">
-				</div>
-			</div>
-		</div>
-	</div>
-
-	<!-- <div id="fh5co-started" class="fh5co-bg-dark">
-		<div class="overlay"></div>
-		<div class="container">
-			<div class="row animate-box">
-				<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
-					<h2>Contact Me!</h2>
-				</div>
-				<div class="choose animate-box">
-					<form action="#">
-						<div class="row form-group">
-							<div class="col-md-6">
-								<input type="text" id="fname" class="form-control" placeholder="Your name">
-							</div>
-						</div>
-		
-						<div class="row form-group">
-							<div class="col-md-12">
-								<input type="text" id="email" class="form-control" placeholder="Email address">
-							</div>
-						</div>
-		
-						<div class="row form-group">
-							<div class="col-md-12">
-								<input type="text" id="subject" class="form-control" placeholder="Title">
-							</div>
-						</div>
-		
-						<div class="row form-group">
-							<div class="col-md-12">
-								<textarea name="message" id="message" cols="30" rows="10" class="form-control" placeholder="Your message"></textarea>
-							</div>
-						</div>
-						<div class="form-group">
-							<input type="submit" value="Send Message" class="btn btn-primary">
-						</div>
-		
-					</form>	
-				</div>
-			</div>
-		</div>
-	</div> -->
-
-
-
-	<!-- <div id="fh5co-consult">
-		<div class="choose animate-box" style="background-color: white">
-			<h2 style="text-align: center;">Contact Me!</h2>
-			<form action="#">
-				<div class="row form-group">
-					<div class="col-md-12">
-						<input type="text" id="fname" class="form-control" placeholder="Your name">
-					</div>
-				</div>
-
-				<div class="row form-group">
-					<div class="col-md-12">
-						<input type="text" id="email" class="form-control" placeholder="Email address">
-					</div>
-				</div>
-
-				<div class="row form-group">
-					<div class="col-md-12">
-						<input type="text" id="subject" class="form-control" placeholder="Title">
-					</div>
-				</div>
-
-				<div class="row form-group">
-					<div class="col-md-12">
-						<textarea name="message" id="message" cols="30" rows="10" class="form-control" placeholder="Your message"></textarea>
-					</div>
-				</div>
-				<div class="form-group" style="text-align: center;">
-					<input type="submit" value="Send Message" class="btn btn-primary">
-				</div>
-
-			</form>	
-		</div>
-	</div> -->
-	<!--
-	<div id="map" class="fh5co-map"></div>
-	</div>
-	-->
-
-	<div id="fh5co-footer">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-12">
-					<p>Contact me!</p>
-					<p><i class="icon-message"></i> matheus.ptc.mg@gmail.com</p>
-				</div>
-			</div>
-		</div>
-	</div>
-
-	<div class="gototop js-top">
-		<a href="#" class="js-gotop"><i class="icon-arrow-up22"></i></a>
-	</div>
-
-	<div class="modal fade project-modal" id="project-modal" tabindex="-1" role="dialog"
-		aria-labelledby="project-modal-title">
-		<div class="modal-dialog modal-lg" role="document">
-			<div class="modal-content">
-				<button type="button" class="project-modal-close" data-dismiss="modal" aria-label="Close">
-					<span aria-hidden="true">&times;</span>
-				</button>
-				<div class="modal-body project-modal-body">
-					<div class="project-modal-media-wrap">
-						<img id="project-modal-media" class="project-modal-media" alt="">
-					</div>
-					<div class="project-modal-copy">
-						<p id="project-modal-year" class="project-modal-year"></p>
-						<h3 id="project-modal-title"></h3>
-						<p id="project-modal-summary" class="project-modal-summary"></p>
-						<div id="project-modal-tags" class="project-modal-tags"></div>
-						<div id="project-modal-description" class="project-modal-description"></div>
-						<ul id="project-modal-highlights" class="project-modal-highlights"></ul>
-						<div id="project-modal-links" class="project-modal-links"></div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-
-
-
-
-
-	<!-- jQuery -->
-	<script src="js/jquery.min.js"></script>
-	<!-- jQuery Easing -->
-	<script src="js/jquery.easing.1.3.js"></script>
-	<!-- Bootstrap -->
-	<script src="js/bootstrap.min.js"></script>
-	<!-- Waypoints -->
-	<script src="js/jquery.waypoints.min.js"></script>
-	<!-- Stellar Parallax -->
-	<script src="js/jquery.stellar.min.js"></script>
-	<!-- Easy PieChart -->
-	<script src="js/jquery.easypiechart.min.js"></script>
-	<!-- Google Map -->
-	<script
-		src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCefOgb1ZWqYtj7raVSmN4PL2WkTrc-KyA&sensor=false"></script>
-	<script src="js/google_map.js"></script>
-
-	<!-- Main -->
-	<script src="js/main.js"></script>
-
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Say hello!</h2>
+      <a class="email" href="mailto:matheus.ptc.mg@gmail.com">matheus.ptc.mg@gmail.com</a>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/matheusdelimasilva/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/matheusdelimasilva" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <button id="motion">Pause motion</button>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+  <dialog id="project-sheet" aria-labelledby="detail-title">
+    <div class="sheet-top">
+      <span id="sheet-year"></span>
+      <button id="close-sheet" aria-label="Close project" autofocus>×</button>
+    </div>
+    <div class="sides">
+      <figure>
+        <div class="media-frame">
+          <img id="project-image" alt="" hidden>
+          <span id="wordi-still" hidden><iframe title="Wordi sample board" tabindex="-1" inert sandbox="" data-src="images/sketchbook/wordi.html"></iframe></span>
+          <button id="enlarge" aria-label="Enlarge image" aria-pressed="false"><span class="zoom" aria-hidden="true">⤢</span></button>
+        </div>
+        <figcaption id="photo-caption"></figcaption>
+      </figure>
+      <div class="notes">
+        <h2 id="detail-title"></h2>
+        <p id="description"></p>
+        <h3>Build notes</h3>
+        <ul id="highlights"></ul>
+        <p id="tools"></p>
+        <details id="technical">
+          <summary>Technical details</summary>
+          <div id="long-description"></div>
+        </details>
+        <div class="links"><a id="demo" target="_blank" rel="noopener">Play demo ↗</a><a id="repo" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </div>
+    </div>
+    <div class="pager">
+      <button id="prev-project">← Previous</button>
+      <span id="position" aria-live="polite"></span>
+      <button id="next-project">Next →</button>
+    </div>
+  </dialog>
 </body>
-
 </html>
